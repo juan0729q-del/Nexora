@@ -1,8 +1,8 @@
 {
-  "copPerUsd": 3468.37,
-  "updatedAt": "2026-12-03T00:00:00-05:00",
+  "copPerUsd": 3517.43,
+  "updatedAt": "2026-12-04T00:00:00-05:00",
   "source": "Superintendencia Financiera de Colombia via Datos Abiertos Colombia",
   "sourceUrl": "https://www.datos.gov.co/resource/32sa-8pi3.json",
-  "effectiveFrom": "2026-12-03",
-  "effectiveTo": "2026-12-03"
+  "effectiveFrom": "2026-12-04",
+  "effectiveTo": "2026-12-04"
 }
